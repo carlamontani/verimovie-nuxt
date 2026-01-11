@@ -1,6 +1,6 @@
 # 🎬 VeriFlix - Movie Management Application
 
-Una aplicación web moderna para gestión de películas construida con Vue.js/Nuxt 3, que consume la API de OMDb y permite a los usuarios administrar sus películas favoritas.
+WebApp para gestión de películas construida con Vue.js/Nuxt 3, que consume la API de OMDb y permite a los usuarios administrar sus películas favoritas.
 
 ![Nuxt]
 ![TypeScript]
