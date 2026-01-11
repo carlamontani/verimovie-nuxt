@@ -7,7 +7,7 @@ WebApp para gestión de películas construida con Vue.js/Nuxt 3, que consume la 
 [MongoDB]
 [TailwindCSS]
 
-Deploy [@web](https://verimovie-nuxt.vercel.app/)
+Deploy [@verimoviesite](https://verimovie-nuxt.vercel.app/)
 - **Username:** `user1234`
 - **Password:** `1234`
 ---
@@ -328,4 +328,3 @@ npm run lint:fix       # Arreglar problemas automáticamente
 
 **Tu Nombre**
 - GitHub: [@carlamontani](https://github.com/carlamontani)
-# verimovie-nuxt
