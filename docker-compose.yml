@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: movie-challenge
+    ports:
+      - "3000:3000"
+    environment:
+      - OMDB_API_KEY=${OMDB_API_KEY}
+      - MONGODB_URI=${MONGODB_URI}
+    restart: unless-stopped

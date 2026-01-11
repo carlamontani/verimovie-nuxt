@@ -1,0 +1,13 @@
+node_modules
+.nuxt
+.output
+dist
+.git
+.gitignore
+README.md
+.env
+test-results
+playwright-report
+coverage
+*.log
+.DS_Store
